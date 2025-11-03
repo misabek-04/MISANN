@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MISANN — Official Links</title>
+  <meta name="description" content="All official links for MISANN — follow on YouTube, Instagram and TikTok." />
+  <meta property="og:title" content="MISANN — Official Links" />
+  <meta property="og:description" content="Follow MISANN and stay updated." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="avatar.png" />
+  <link rel="icon" type="image/png" href="/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mist:'#6f8387', tealish:'#3aa1a8', sand:'#f3e7db'
+          },
+          fontFamily: { sans: ['Plus Jakarta Sans','system-ui','sans-serif'] },
+          boxShadow: { soft: '0 10px 30px rgba(0,0,0,0.08)' }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { height: 100%; }
+    body {
+      background: linear-gradient(180deg, #6f8387 0%, #3aa1a8 45%, #f3e7db 100%);
+      color: #0f1f28;
+    }
+    .fade { opacity:0; transform: translateY(8px); transition: .5s ease; }
+    .fade.appear { opacity:1; transform:none; }
+    .btn { display:block; border-radius: 16px; padding: 14px 18px; border: 1px solid rgba(15,31,40,.15); background: rgba(255,255,255,.85); backdrop-filter: blur(4px);}
+    .btn:hover { background: rgba(255,255,255,1); }
+  </style>
+</head>
+<body class="font-sans min-h-screen flex items-center justify-center px-4">
+  <main class="w-full max-w-md text-center">
+    <div class="mx-auto w-28 h-28 rounded-full overflow-hidden shadow-soft ring-2 ring-white/70">
+      <img src="avatar.png" alt="MISANN avatar" class="w-full h-full object-cover" />
+    </div>
+    <h1 class="mt-5 text-4xl font-extrabold tracking-wide text-white drop-shadow">MISANN</h1>
+    <p class="mt-2 text-white/90">Official Links</p>
+
+    <div class="mt-8 grid gap-3">
+      <a class="fade btn" href="https://www.youtube.com/channel/UCEzTxJ_VZFPwN1sCzhmTDOA" target="_blank" rel="noopener">▶️ YouTube (main)</a>
+      <a class="fade btn" href="https://www.instagram.com/misanekkk._?igsh=MTRieHRtYTEwOHhpYQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">📸 Instagram</a>
+      <a class="fade btn" href="https://www.tiktok.com/@realmisann04" target="_blank" rel="noopener">🎵 TikTok</a>
+    </div>
+
+    <p class="mt-8 text-xs text-white/80">© 2025 MISANN</p>
+  </main>
+  <script>
+    const io = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting) e.target.classList.add('appear')})},{threshold:.1});
+    document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
